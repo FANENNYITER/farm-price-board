@@ -1,0 +1,16 @@
+{
+  "id": ".",
+  "name": "Green Acres Harvest Market",
+  "short_name": "Harvest Board",
+  "description": "Green Acres farm stand daily price board with local-only price editing.",
+  "lang": "en-US",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5eedc",
+  "theme_color": "#7f1f24",
+  "icons": [
+    { "src": "icons/harvest-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icons/harvest-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
