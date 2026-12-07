@@ -1,50 +1,17 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#7f1f24">
-  <meta name="description" content="Green Acres farm price board — sample seasonal produce, eggs and local delivery information.">
-  <meta name="robots" content="noindex,nofollow">
-  <title>Green Acres — Harvest Market Price Board</title>
-  <link rel="manifest" href="manifest.webmanifest">
-  <link rel="icon" href="icons/harvest-192.png" type="image/png">
-  <link rel="stylesheet" href="styles.css">
-  <script src="script.js" defer></script>
-</head>
-<body>
-  <a class="skip-link" href="#main">Skip to the price board</a>
-  <header class="masthead" id="home">
-    <a class="wordmark" href="#home" aria-label="Green Acres farm stand home">
-      <svg class="leaf-mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M39 8C20 7 9 15 9 29c0 6 4 10 10 10C34 39 41 23 39 8Z"/><path d="M10 39c7-10 15-16 25-22"/></svg>
-      <span>GREEN ACRES <small>FARM STAND · EST. 1986</small></span>
-    </a>
-    <div class="mast-right"><span class="open-tag"><i></i> HARVEST BOARD</span><a class="phone-link" href="tel:+15550140286">Call the farm <span aria-hidden="true">↗</span></a></div>
-  </header>
-  <main id="main">
-    <section class="field-intro" aria-labelledby="page-title">
-      <div class="intro-copy"><p class="kicker">FIELD NOTES · THE DAILY PICK</p><h1 id="page-title">Harvest<br><em>market.</em></h1><p class="dek">A little dirt under the nails. A good thing on the table. Here’s what we’ve gathered at Green Acres.</p><a class="jump-link" href="#prices">Browse today’s board <span aria-hidden="true">↓</span></a></div>
-      <div class="field-art" aria-label="Harvest-red sun setting over wheat rows" role="img">
-        <div class="paint-sun"></div><svg class="wheat" viewBox="0 0 500 330" aria-hidden="true"><path d="M40 310C140 225 238 230 500 105v225H40Z" fill="#542f23"/><path d="M0 291c115-76 218-73 500-190M0 319c119-58 258-55 500-151" fill="none" stroke="#a66036" stroke-width="4"/><path d="M272 327c-2-78-12-150-36-221m-1 37c-21-8-32-19-35-36 21 6 34 17 41 36m-34 45c-23-8-35-20-38-37 22 6 36 18 44 37m64 73c4-72 21-138 52-202m-42 43c22-10 33-23 34-40-21 8-34 21-41 41m24 58c23-10 35-23 36-40-21 8-35 20-43 41" fill="none" stroke="#e4b956" stroke-width="6" stroke-linecap="round"/><path d="M120 322c-1-47-10-86-26-119m-3 28c-18-6-27-16-29-31 18 6 29 15 36 31m42 84c4-41 17-77 39-109m-29 28c19-7 29-18 30-32-18 6-29 16-36 32" fill="none" stroke="#d89b42" stroke-width="5" stroke-linecap="round"/></svg>
-        <span class="round-stamp">GROWN<br>NEARBY<br>✳</span><span class="art-caption">LATE-SEASON LIGHT · GREEN ACRES</span>
-      </div>
-      <div class="intro-rule"><span>LOCAL HARVEST · HONEST PRICES</span><span>ISSUE Nº 01 <b class="wiggle" aria-hidden="true">✳</b></span></div>
-    </section>
-    <section class="market-section" id="prices" aria-labelledby="board-title">
-      <div class="section-title"><div><p class="kicker dark">TODAY AT THE STAND</p><h2 id="board-title">The chalkboard <span>list</span></h2></div><div class="date-block"><span class="date-ornament" aria-hidden="true">✳</span><span>MARKED FRESH<br><strong id="updated-date">—</strong></span></div></div>
-      <div class="market-grid">
-        <div class="board-wrap"><div class="board" aria-label="Sample farm stand price list"><div class="board-heading"><span>FROM OUR FIELDS &amp; COOP</span><span>PRICE</span></div>
-          <div class="price-line"><span class="crop-badge wheat-badge" aria-hidden="true">✳</span><div class="crop-name"><strong>Farm eggs</strong><small>Free-range · half dozen</small></div><span class="price" data-price="eggs">$4.50</span></div>
-          <div class="price-line"><span class="crop-badge tomato-badge" aria-hidden="true">●</span><div class="crop-name"><strong>Vine tomatoes</strong><small>Sun-ripened · per lb</small></div><span class="price" data-price="tomatoes">$3.00</span></div>
-          <div class="price-line"><span class="crop-badge pepper-badge" aria-hidden="true">●</span><div class="crop-name"><strong>Sweet peppers</strong><small>Mixed colors · per lb</small></div><span class="price" data-price="peppers">$2.75</span></div>
-          <p class="sample-note">Sample prices for demonstration · call to confirm today’s availability.</p>
-          <div class="board-tools"><button id="edit-prices" class="board-button" type="button">Edit prices</button><button id="reset-prices" class="reset-button" type="button" hidden>Reset sample prices</button><span id="save-status" role="status" aria-live="polite">Price edits stay on this device.</span></div>
-        </div></div>
-        <aside class="route-note" aria-labelledby="route-title"><svg class="route-doodle" viewBox="0 0 90 55" aria-hidden="true"><path d="M4 42c16-31 25 18 39-9S66 9 86 22"/><path d="m77 13 10 9-12 4"/></svg><p class="kicker dark">THE NEIGHBORHOOD LOOP</p><h3 id="route-title">Along our<br>delivery route.</h3><p class="route-copy">We bring the good stuff to nearby neighbors.</p><ul class="route-list"><li><span>01</span> Mapleton</li><li><span>02</span> Cedar Grove</li><li><span>03</span> Northfield</li></ul><p class="route-foot">Sample delivery areas · ask us about your address.</p></aside>
-      </div>
-    </section>
-    <section class="contact-strip"><div class="contact-seal" aria-hidden="true"><svg viewBox="0 0 60 60"><path d="M30 52V20m0 15C14 35 10 23 11 12c12 0 20 7 19 23Zm0-7c0-12 8-20 21-21 1 13-6 22-21 24"/></svg></div><div><p class="kicker dark">A QUESTION? A CRAVING?</p><h2>Let’s talk <em>fresh.</em></h2></div><a class="call-button" href="tel:+15550140286">Call the farm <span aria-hidden="true">↗</span></a></section>
-  </main>
-  <footer><a class="footer-brand" href="#home">GREEN ACRES</a><span>Good things grow here.</span><span class="sample-contact">Sample contact · <a href="tel:+15550140286">(555) 014-0286</a></span><button id="install-app" class="install-button" type="button" hidden>Install board</button><span id="offline-status" class="offline-status" role="status" aria-live="polite">Online</span></footer>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#7f1f24" />
+    <meta name="description" content="Green Acres farm price board — sample seasonal produce, eggs and local delivery information." />
+    <meta name="robots" content="noindex,nofollow" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" href="/icons/harvest-192.png" type="image/png" />
+    <title>Green Acres — Harvest Market Price Board</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
 </html>
